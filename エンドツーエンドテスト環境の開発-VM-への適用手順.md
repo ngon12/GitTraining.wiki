@@ -1,4 +1,4 @@
-WebdriverIO を使った新しいエンドツーエンドテスト環境を開発 VM に適用する手順の説明です。あらかじめ[Ansible のインストール](https://github.com/hituji-inc/hituji-provision/wiki#ansible-のインストール)を行っておいてください。
+WebdriverIO を使った新しいエンドツーエンドテスト環境を開発 VM に適用する手順の説明です。あらかじめ[Ansible のインストール](https://github.com/ngon12/GitTraining/wiki/Ansible-%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)を行っておいてください。
 
 ## 手順
 
